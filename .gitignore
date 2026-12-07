@@ -1,0 +1,8 @@
+# fetched / built by initialize.sh (only the README is tracked)
+dependencies/*
+!dependencies/README.md
+# datasets and experiment outputs (see README)
+data/
+results/
+__pycache__/
+*.pyc
