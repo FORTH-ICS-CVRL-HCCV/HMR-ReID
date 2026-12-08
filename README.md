@@ -4,6 +4,12 @@ Code for the VISAPP 2027 paper **Persistent Human Tracking via Human Mesh Recove
 Identity Association, and Efficient Motion-Gated Inference** (Ammar Qammaz and Antonis Argyros,
 Institute of Computer Science, FORTH).
 
+![Qualitative results: detections with identities, recovered meshes overlaid on the frame, and the accumulated avatars](doc/reid.jpg)
+
+*DanceTrack, 3DPW and CMU Panoptic. Left to right: person detections with their identities, the recovered
+coloured meshes over the frame, and each person's avatar as accumulated over the video (semi-transparent
+parts have not been observed yet).*
+
 Human mesh recovery models such as SAM 3D Body regress every detected person in isolation, so
 detection order is not identity. This work keeps identities by comparing appearance on the
 recovered body surface itself:
